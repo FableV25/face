@@ -15,7 +15,7 @@ def resize_to_4096(input_path):
     # Save as JPG
     img.save(output_path, "JPEG", quality=95)
 
-    print(f"✅ Image saved as {output_path} with size {img.size}")
+    print(f"Resized: Image saved as {output_path} with size {img.size}")
 
 # Example usage
-resize_to_4096("C:/Users/Fabian Puentes/Desktop/face/ai/photos/DSC_6224-min.JPG", "output.jpg")
+resize_to_4096("C:/Users/Fabian Puentes/Desktop/face/ai/photos/DSC_6224-min.JPG")
